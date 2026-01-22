@@ -43,7 +43,7 @@ The system follows a "Route-then-Retrieve" architecture to maximize accuracy and
 
 ```bash
 # Clone the repository
-git clone https://github.com/USERNAME/REPO_NAME.git
+git clone https://github.com/aniket-work/autonomous-rfp-response-engine.git
 cd REPO_NAME
 
 # Install dependencies
